@@ -6,4 +6,6 @@ Die Musik zum Podcast kommt von [Finkbass](https://finkbass.com/).
 
 Hier findet ihr die Podcast Episode F.U.C.K.004 Geometrische Körper und feministische Räume von Jenny Genzmer:
 
-![F.U.C.K.004](/assets/FUCK004_Geometrische-Körper-und-feministische-Räume.mp3)
+<audio controls>
+  <source src="/assets/FUCK004_Geometrische-Körper-und-feministische-Räume.mp3" type="audio/mpeg">
+</audio>
