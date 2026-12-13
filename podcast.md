@@ -26,7 +26,7 @@ Die Musik zum Podcast kommt von [Finkbass](https://finkbass.com/).
 <audio controls>
   <source 
     src="/assets/FUCK002_Sortiert-euch-nicht-selbst-aus.mp3"
-    type="audio/mpeg
+    type="audio/mpeg"
   >
 </audio>
 
